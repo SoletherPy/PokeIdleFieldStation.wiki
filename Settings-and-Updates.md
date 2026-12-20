@@ -1,6 +1,6 @@
 # Settings and Updates
 
-![Pagina Settings completa](https://raw.githubusercontent.com/SoletherPy/PokeIdleFieldStation/main/docs/images/full-settings.png)
+![Pagina Settings completa](images/full-settings.png)
 
 ## Appearance
 

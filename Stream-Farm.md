@@ -1,6 +1,6 @@
 # Stream Farm
 
-![Stream Farm completo](https://raw.githubusercontent.com/SoletherPy/PokeIdleFieldStation/main/docs/images/full-stream-farm.png)
+![Stream Farm completo](images/full-stream-farm.png)
 
 Stream Farm watches official PokeIdle Twitch and Kick partner channels and uses account channel points for the in-game XP, Capture, and Shiny bonuses you choose.
 
